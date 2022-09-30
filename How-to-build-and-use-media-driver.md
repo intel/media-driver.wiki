@@ -28,7 +28,7 @@ $ cd gmmlib/
 
 $ mkdir build && cd build
 
-$ cmake -DCMAKE_INSTALL_PREFIX=/usr/ -DCMAKE_BUILD_TYPE=ReleaseInternal ..
+$ cmake -DCMAKE_INSTALL_PREFIX=/usr/ -DCMAKE_INSTALL_LIBDIR=/usr/lib/x86_64-linux-gnu -DCMAKE_BUILD_TYPE=ReleaseInternal ..
   (this command is building release internal version)
 
 $ make -j8
@@ -41,7 +41,7 @@ $ mkdir build_media
 
 $ cd build_media
 
-$ cmake -DCMAKE_INSTALL_PREFIX=/usr ../media-driver
+$ cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=/usr/lib/x86_64-linux-gnu ../media-driver
 
 (If building debug or release internal version, please use this command:
 $ cmake -DCMAKE_INSTALL_PREFIX=/usr  -DBUILD_TYPE=release-internal ../media-driver)
