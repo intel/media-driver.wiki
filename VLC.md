@@ -7,7 +7,6 @@ $ cd ffmpeg
 $ ./configure --enable-gpl --enable-postproc --prefix=/path/to/ --enable-shared --enable-vaapi
 $ make
 $ make install
-
 ```
 - Install VLC
 ```
@@ -17,7 +16,6 @@ $ cd vlc
 $ ./bootstrap
 $ ./configure
 $ make
-
 ```
 - Run following command to check it
 
