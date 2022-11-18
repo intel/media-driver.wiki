@@ -16,14 +16,14 @@ $vim /etc/igfx_user_feature_next.txt
 
 ```
 [config]
-    key1 = value1
+    registry key1 = value1
 [report]
-    key2 = value2
+    report key2 = value2
 ```
 
 ### How to dump VP input/output surface?
 
-1. Firstly create a surface dump file, like vp_dump as below. Please make sure this folder is writable. The surfaces will be dumped in this file folder.
+1. Firstly create a surface dump file folder, like vp_dump as below. Please make sure this folder is writable. The surfaces will be dumped in this file folder.
     ```
     $mkdir -p /data/vp_dump
     ```
@@ -47,7 +47,7 @@ $vim /etc/igfx_user_feature_next.txt
     ```
     $mkdir -p /data/vp_dump
     ```
-2. Add below keys to /etc/igfx_user_feature_next.txt under "[config]". It will saved HLG log to /data/vp_dump/igd_xxxx.log, which will give you some hints about driver behavior.
+2. Add below keys to /etc/igfx_user_feature_next.txt under "[config]". It will saved HLT log to /data/vp_dump/igd_xxxx.log, which will give you some hints about driver behavior.
     ```
     [config]
     Message Print Enabled=1
