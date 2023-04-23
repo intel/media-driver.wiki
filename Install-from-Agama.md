@@ -1,6 +1,11 @@
-# Installation Steps
-## Add package repository
-Agama provides package repository support, it's required to add the source list on your environment following below introduction.
+# Agama Package Preparing
+Agama is package repository source created by Intel to provide healthy driver/runtime/application packages. Media stack depends on DRM Kernel, step1&2 below are necessary for Kernel environment setting up. If you intent to run BRC encode cases, step3 is also needed.
+
+1. [step-1-add-package-repository](https://dgpu-docs.intel.com/installation-guides/ubuntu/ubuntu-jammy-arc.html#step-1-add-package-repository)
+2. [step-2-install-linux-kernel](https://dgpu-docs.intel.com/installation-guides/ubuntu/ubuntu-jammy-arc.html#step-2-install-linux-kernel)
+3. [step-3-install-intel-gpu-fws](https://dgpu-docs.intel.com/installation-guides/ubuntu/ubuntu-jammy-arc.html#step-3-install-intel-gpu-fws)
+
+Below is the reference to add related package repository source.
 ### Red Hat
 ```
 sudo dnf install -y 'dnf-command(config-manager)'
@@ -24,7 +29,7 @@ sudo apt-add-repository \
   'deb [arch=amd64] https://repositories.intel.com/graphics/ubuntu $CODE_NAME main'
 ```
 ***Note: the $CODE_NAME in command line is Ubuntu code name, like bionic, focal, etc.***
-## Install run-time packages
+# Install Media Stack Packages
 Media stack packages name are slightly different between SLES/RHEL rpm package and Ubuntu deb packages. The libdrm-dev is also necessary for media stack, but original OSV image always contains suitable libdrm-dev version, so no need to install it specifically. The media-driver  package depends on Libva and GmmLib which would be installed automatically once you install media-driver, so no need to explicitly install GmmLib and Libva.
 <table border="1">  
   <tr>
@@ -129,7 +134,7 @@ Media stack packages name are slightly different between SLES/RHEL rpm package a
   </tr>
 </table>
 
-## Validate Media
+# Validate Media Stack Environment
 After media packages installed, there is a helpful application vainfo could provide basic media status. In SLES/RHEL packages, vainfo is combined in libva-utils rpm package. Here is an example on TGL Ubuntu system
 ```
 $ vainfo
