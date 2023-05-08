@@ -6,7 +6,7 @@ There are some tools could help us to collect driver and hardware information to
 
 It's required to use Media driver release-internal or debug version for Codechal dump. Release version driver can not support this debug tool for performance and efficiency.
 
-## How to dump Codechal Dump
+## How to dump Codechal Dump?
 1. Firstly create a codechal dump file folder as below. Please make sure this folder is writable. The logs will be dumped into this file folder.
     ```
     $mkdir -p /data/codechal_dump
@@ -35,7 +35,7 @@ It's required to use Media driver release-internal or debug version for Codechal
 
 3. Run test cases, then collect data under /data/codechal_dump.
 
-## How to dump driver log
+## How to dump driver log?
 1. Firstly create a dump file folder. Please make sure this folder is writable. The logs will be dumped into this file folder. You can create this folder anywhere you want.
     ```
     $mkdir -p /data/driver_dump
