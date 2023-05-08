@@ -20,6 +20,7 @@
     - [[Per platform build]]
     - [[X-Wayland]]
     - [[Deprecated Features]]
+    - [[Existing Known Issue List]]
 - Debug Tool
     - [[Decode and Encode Debug Tool and surface dump]]
     - [[Video Processing Debug Tool]]
