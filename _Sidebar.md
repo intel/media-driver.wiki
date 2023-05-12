@@ -7,6 +7,7 @@
     - [[Media Driver Shaders (EU Kernels)]]
     - [[Install from OSV package]]
     - [[Install from Agama]]
+    - [[Pre-Build Media Stack Package]]
     - [[Alchemist(DG2) and ATSM Setup]]
 - GPU HW acceleration enabling
     - [[FFMpeg]]
