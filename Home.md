@@ -20,3 +20,14 @@ Here is the component mapping table for different OSV distro.
 | MediaSDK dispatcher   | libmfx.so                                                            | libmfx1                        | libmfx1            | intel-mediasdk*.rpm            | usr/lib/x86_64-linux-gnu     | usr/lib64             | https://github.com/Intel-Media-SDK/MediaSDK                |
 | MediaSDK sample       | sample_* tools                                                       | libmfx-tools                   | libmfx-utils       | intel-mediasdk-utils           | usr/share/mfx/samples        | usr/share/mfx/samples | https://github.com/Intel-Media-SDK/MediaSDK                |
 | CMRT(limited support) | libigfxcmrt.so                                                       | libigfxcmrt                    | libigfxcmrt        | combined in intel-media-driver | usr/lib/x86_64-linux-gnu     | usr/lib64             | https://github.com/intel/media-driver/tree/master/cmrtlib  |
+
+
+## Media Release Model
+Media driver and oneVPL GPU RT supports two release models.
+1. Rolling release, bi-weekly tag for early engineering engagement.
+2. Quarterly release, quarterly tag with branch creation, hotfix is supported for critical bug fix.
+
+These two release models are using same tag naming rule, `<year>.<minor>.<micro>`. `<year>` version will be updated once each Q4 release completed to start next year release. `<minor>` version starts from `1` which will be upgraded when new quarter, new key platform or new key feature upstream. `<micro>` version starts from `0` which will be upgraded when release tagged.
+
+![image](https://github.com/intel/media-driver/assets/34122804/7d48a878-7ecf-4a8d-b37f-7fa3d436a842)
+
