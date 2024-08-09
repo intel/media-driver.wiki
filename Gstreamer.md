@@ -1,2 +1,2 @@
 You can follow below link to setup media stack for Gstreamer.<br/>
-[Reference for Gstreamer setup](https://01.org/linuxmedia/quickstart/gstreamer-vaapi-msdk-installation-environment)
+[Reference for Gstreamer setup](https://www.intel.com/content/www/us/en/developer/articles/technical/gstreamer-vaapi-media-sdk-installation-environment.html)
