@@ -3,4 +3,4 @@ And build FFMpeg following [FFMpeg build guide](https://trac.ffmpeg.org/wiki/Com
 
 
 You can also reference below link.<br/>
-https://01.org/linuxmedia/quickstart/ffmpeg-vaapi-qsv-installation-environment 
+https://www.intel.com/content/www/us/en/developer/articles/technical/linux-ffmpeg-vaapi-qsv-installation-environment.html
